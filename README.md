@@ -1,16 +1,20 @@
-# shop_app
+# 🛍️ Shop App
 
-A new Flutter project.
+**Browse** · **Search** · **Favorites**
 
-## Getting Started
+Browse the storefront, search for a product, or save a favorite. This Flutter project includes onboarding and account screens alongside the catalog.
 
-This project is a starting point for a Flutter application.
+## Explore the storefront
 
-A few resources to get you started if this is your first Flutter project:
+- Onboarding, login and registration
+- Home with banners and categories, favourites, search and settings
+- REST API over Dio, BLoC (Cubit) state management
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## 🛠️ Try it locally
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+From the project root, try the commands below. Startup has not been tested for this README.
+
+```bash
+flutter pub get
+flutter run
+```
